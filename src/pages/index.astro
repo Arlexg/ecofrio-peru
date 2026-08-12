@@ -1,0 +1,462 @@
+---
+import '../styles/global.css';
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoFrío Perú — Refrigeración Industrial Sostenible | Cámaras Frigoríficas</title>
+  <meta name="description" content="Diseño, fabricación e instalación de cámaras frigoríficas eco-eficientes en Lima y Perú. 15+ años, 500+ proyectos, 40% ahorro energético. Cotización gratuita." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+  <!-- ═══════════════════════ HEADER ═══════════════════════ -->
+  <header class="fixed top-0 w-full z-50 glass-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 lg:h-18">
+        <a href="#" class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 to-teal-500 flex items-center justify-center shadow-lg shadow-sky-500/20">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m-8-9H3m18 0h-1m-2.636-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707"/></svg>
+          </div>
+          <div><span class="text-lg font-extrabold text-slate-900 tracking-tight">Eco<span class="text-fresh">Frío</span></span><span class="hidden sm:block text-[9px] text-slate-400 tracking-[0.2em] uppercase -mt-0.5">Refrigeración Sostenible</span></div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-7 text-[13px] font-semibold text-slate-500">
+          <a href="#servicios" class="hover:text-sky-600 transition-colors">Servicios</a>
+          <a href="#eco" class="hover:text-sky-600 transition-colors">Eco-eficiencia</a>
+          <a href="#proyectos" class="hover:text-sky-600 transition-colors">Proyectos</a>
+          <a href="#proceso" class="hover:text-sky-600 transition-colors">Proceso</a>
+          <a href="#testimonios" class="hover:text-sky-600 transition-colors">Testimonios</a>
+          <a href="#faq" class="hover:text-sky-600 transition-colors">FAQ</a>
+        </nav>
+        <a href="#contacto" class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-sky-500 to-teal-500 text-white text-sm font-bold rounded-full shadow-lg shadow-sky-500/25 hover:shadow-xl hover:shadow-sky-500/30 transition-all duration-300 hover:-translate-y-0.5">Cotizar Ahora <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+        <!-- Hamburguesa móvil -->
+        <button id="menuBtn" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-xl bg-slate-100 text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition-colors" aria-label="Abrir menú">
+          <svg id="menuIcon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="closeIcon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Menú móvil -->
+    <div id="mobileMenu" class="lg:hidden hidden bg-white border-t border-slate-100 shadow-xl">
+      <nav class="max-w-7xl mx-auto px-4 py-6 flex flex-col gap-1">
+        <a href="#servicios" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 font-semibold hover:bg-sky-50 hover:text-sky-600 transition-colors">Servicios</a>
+        <a href="#eco" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 font-semibold hover:bg-sky-50 hover:text-sky-600 transition-colors">Eco-eficiencia</a>
+        <a href="#proyectos" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 font-semibold hover:bg-sky-50 hover:text-sky-600 transition-colors">Proyectos</a>
+        <a href="#proceso" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 font-semibold hover:bg-sky-50 hover:text-sky-600 transition-colors">Proceso</a>
+        <a href="#testimonios" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 font-semibold hover:bg-sky-50 hover:text-sky-600 transition-colors">Testimonios</a>
+        <a href="#faq" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 font-semibold hover:bg-sky-50 hover:text-sky-600 transition-colors">FAQ</a>
+        <a href="#contacto" class="mt-3 block text-center px-4 py-3.5 bg-gradient-to-r from-sky-500 to-teal-500 text-white font-bold rounded-xl shadow-lg shadow-sky-500/25">Cotizar Ahora</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1920&q=80')"></div>
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80')"></div>
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80')"></div>
+    <!-- Overlay más oscuro para ver la imagen -->
+    <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/60 to-slate-900/40 z-10"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-transparent to-slate-900/30 z-10"></div>
+    <div class="blob w-[500px] h-[500px] bg-sky-500 top-20 -right-40 z-10 opacity-10"></div>
+    <div class="blob w-80 h-80 bg-teal-400 bottom-20 left-10 z-10 opacity-10"></div>
+
+    <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-20 w-full">
+      <div class="max-w-3xl">
+        <div class="reveal inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-teal-500/20 border border-teal-400/30 backdrop-blur-sm mb-8">
+          <svg class="w-4 h-4 text-teal-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          <span class="text-teal-200 text-sm font-semibold">Certificación de eficiencia energética clase A+</span>
+        </div>
+
+        <h1 class="reveal reveal-d1 text-4xl sm:text-5xl lg:text-[4.25rem] font-black leading-[1.08] mb-6 text-white">
+          Refrigeración Industrial<br/>
+          <span class="text-fresh">Eficiente y Sostenible</span>
+        </h1>
+
+        <p class="reveal reveal-d2 text-lg sm:text-xl text-slate-300 max-w-2xl mb-10 leading-relaxed">
+          Diseñamos e instalamos cámaras frigoríficas de última generación que reducen hasta un 40% el consumo energético. Más de 500 proyectos exitosos en todo el Perú respaldan nuestra ingeniería de precisión.
+        </p>
+
+        <div class="reveal reveal-d3 flex flex-col sm:flex-row gap-4 mb-16">
+          <a href="#contacto" class="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-sky-500 to-teal-500 text-white font-bold text-lg rounded-full shadow-xl shadow-sky-500/30 hover:shadow-2xl hover:shadow-sky-500/40 transition-all duration-300 hover:-translate-y-1">
+            Solicitar Cotización Gratuita
+            <svg class="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="#proyectos" class="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white/25 text-white font-bold text-lg rounded-full hover:bg-white/10 backdrop-blur-sm transition-all duration-300">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/></svg>
+            Ver Proyectos
+          </a>
+        </div>
+
+        <div class="reveal reveal-d4 flex flex-wrap gap-10">
+          <div><div class="text-3xl font-black text-fresh">15+</div><div class="text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1">Años de experiencia</div></div>
+          <div><div class="text-3xl font-black text-fresh">500+</div><div class="text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1">Proyectos ejecutados</div></div>
+          <div><div class="text-3xl font-black text-fresh">40%</div><div class="text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1">Ahorro energético</div></div>
+          <div><div class="text-3xl font-black text-fresh">24/7</div><div class="text-xs text-slate-400 font-semibold uppercase tracking-wider mt-1">Soporte técnico</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 animate-bounce"><svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg></div>
+  </section>
+
+  <!-- ═══════════════════════ MARCAS ═══════════════════════ -->
+  <section class="py-10 bg-slate-50 border-y border-slate-100 overflow-hidden">
+    <p class="text-center text-xs text-slate-400 uppercase tracking-[0.25em] font-semibold mb-8">Empresas que confían en nuestra ingeniería</p>
+    <div class="relative">
+      <div class="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-slate-50 to-transparent z-10"></div>
+      <div class="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-slate-50 to-transparent z-10"></div>
+      <div class="marquee-track">
+        <div class="flex items-center gap-12 px-6">
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">PESQUERA DEL SUR</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">FRIGORÍFICO LIMA</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">SUPERMERCADOS ANDINOS</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">HOTEL MIRAFLORES</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">LÁCTEOS DEL VALLE</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">AVÍCOLA PACÍFICO</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">CLÍNICA SAN PABLO</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">FRUTOS DEL VALLE</div>
+        </div>
+        <div class="flex items-center gap-12 px-6" aria-hidden="true">
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">PESQUERA DEL SUR</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">FRIGORÍFICO LIMA</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">SUPERMERCADOS ANDINOS</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">HOTEL MIRAFLORES</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">LÁCTEOS DEL VALLE</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">AVÍCOLA PACÍFICO</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">CLÍNICA SAN PABLO</div>
+          <div class="flex-shrink-0 h-10 px-6 bg-white rounded-lg shadow-soft flex items-center text-slate-400 font-bold text-xs tracking-wider">FRUTOS DEL VALLE</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SERVICIOS ═══════════════════════ -->
+  <section id="servicios" class="py-24 lg:py-32 bg-white relative overflow-hidden">
+    <div class="blob w-96 h-96 bg-sky-300 -top-20 -left-20"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-20 reveal">
+        <span class="inline-block text-teal-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-teal-50 px-4 py-1.5 rounded-full">Nuestros servicios</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mb-5">Soluciones Integrales en<br/><span class="text-fresh">Refrigeración Industrial</span></h2>
+        <p class="text-slate-500 max-w-2xl mx-auto text-lg leading-relaxed">Cada proyecto es diseñado a la medida con tecnología eco-eficiente. Componentes certificados y sistemas inteligentes que reducen su huella de carbono.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="reveal reveal-d1 card-lift rounded-3xl overflow-hidden bg-white shadow-soft border border-slate-100 group">
+          <div class="relative h-64 overflow-hidden"><img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80" alt="Cámara de refrigeración" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /><div class="absolute inset-0 bg-gradient-to-t from-white via-white/20 to-transparent"></div><span class="absolute bottom-4 left-6 px-3 py-1 rounded-full bg-white/90 text-sky-600 text-xs font-bold shadow-sm">0°C a 5°C</span></div>
+          <div class="p-8"><h3 class="text-xl font-bold text-slate-900 mb-3">Cámaras de Refrigeración</h3><p class="text-slate-500 leading-relaxed mb-5">Paneles de poliuretano de alta densidad (40 kg/m³), puertas herméticas y sistemas de control digital con monitoreo IoT en tiempo real desde cualquier dispositivo.</p><div class="flex flex-wrap gap-2"><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Diseño a medida</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Monitoreo IoT</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Bajo consumo</span></div></div>
+        </div>
+        <div class="reveal reveal-d2 card-lift rounded-3xl overflow-hidden bg-white shadow-soft border border-slate-100 group">
+          <div class="relative h-64 overflow-hidden"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=800&q=80" alt="Cámara de congelación" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /><div class="absolute inset-0 bg-gradient-to-t from-white via-white/20 to-transparent"></div><span class="absolute bottom-4 left-6 px-3 py-1 rounded-full bg-white/90 text-sky-600 text-xs font-bold shadow-sm">-18°C a -40°C</span></div>
+          <div class="p-8"><h3 class="text-xl font-bold text-slate-900 mb-3">Cámaras de Congelación</h3><p class="text-slate-500 leading-relaxed mb-5">Compresión en cascada y túneles IQF para industria pesquera, cárnica y avícola. Anti-escarcha automático que garantiza la cadena de frío sin interrupciones.</p><div class="flex flex-wrap gap-2"><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Congelación rápida</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Túneles IQF</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Anti-escarcha</span></div></div>
+        </div>
+        <div class="reveal reveal-d3 card-lift rounded-3xl overflow-hidden bg-white shadow-soft border border-slate-100 group">
+          <div class="relative h-64 overflow-hidden"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&q=80" alt="Mantenimiento técnico" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /><div class="absolute inset-0 bg-gradient-to-t from-white via-white/20 to-transparent"></div><span class="absolute bottom-4 left-6 px-3 py-1 rounded-full bg-white/90 text-teal-600 text-xs font-bold shadow-sm">Respuesta &lt; 4h</span></div>
+          <div class="p-8"><h3 class="text-xl font-bold text-slate-900 mb-3">Mantenimiento y Soporte 24/7</h3><p class="text-slate-500 leading-relaxed mb-5">Planes preventivos y correctivos con respuesta en menos de 4 horas. Análisis termográfico, reportes técnicos detallados y repuestos originales garantizados.</p><div class="flex flex-wrap gap-2"><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Emergencias 24/7</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Termografía</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Repuestos originales</span></div></div>
+        </div>
+        <div class="reveal reveal-d4 card-lift rounded-3xl overflow-hidden bg-white shadow-soft border border-slate-100 group">
+          <div class="relative h-64 overflow-hidden"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Proyecto llave en mano" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /><div class="absolute inset-0 bg-gradient-to-t from-white via-white/20 to-transparent"></div><span class="absolute bottom-4 left-6 px-3 py-1 rounded-full bg-white/90 text-teal-600 text-xs font-bold shadow-sm">100% Llave en mano</span></div>
+          <div class="p-8"><h3 class="text-xl font-bold text-slate-900 mb-3">Proyectos Llave en Mano</h3><p class="text-slate-500 leading-relaxed mb-5">Desde consultoría hasta puesta en marcha: estudio térmico gratuito, ingeniería de detalle, instalación eléctrica y mecánica, y capacitación operativa completa.</p><div class="flex flex-wrap gap-2"><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Estudio gratuito</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Ingeniería completa</span><span class="text-xs font-semibold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Capacitación incluida</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ POR QUÉ ECO-EFICIENTE ═══════════════════════ -->
+  <section id="eco" class="py-24 lg:py-32 bg-sky-50 relative overflow-hidden">
+    <div class="blob w-80 h-80 bg-teal-300 bottom-10 right-0"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <span class="inline-block text-sky-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-sky-100 px-4 py-1.5 rounded-full">Eco-eficiencia</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mb-6">¿Por Qué una Cámara<br/><span class="text-fresh">Eco-Eficiente</span>?</h2>
+          <p class="text-slate-500 text-lg leading-relaxed mb-8">Una cámara frigorífica representa hasta el 60% del consumo eléctrico de su operación. Nuestra ingeniería reduce ese impacto con tecnología que cuida su bolsillo y el planeta.</p>
+          <div class="space-y-5">
+            <div class="flex gap-4 items-start"><div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-teal-400 to-teal-500 flex items-center justify-center flex-shrink-0 shadow-lg shadow-teal-400/20"><svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><h4 class="font-bold text-slate-900 mb-1">40% menos consumo eléctrico</h4><p class="text-sm text-slate-500">Compresores inverter y aislamiento de última generación que reducen drásticamente la factura energética mensual.</p></div></div>
+            <div class="flex gap-4 items-start"><div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-400 to-sky-500 flex items-center justify-center flex-shrink-0 shadow-lg shadow-sky-400/20"><svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div><h4 class="font-bold text-slate-900 mb-1">Refrigerantes ecológicos R-448A/R-449A</h4><p class="text-sm text-slate-500">Gases de bajo potencial de calentamiento global (GWP) que cumplen con el Protocolo de Montreal y la normativa Kigali.</p></div></div>
+            <div class="flex gap-4 items-start"><div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-teal-500 to-teal-600 flex items-center justify-center flex-shrink-0 shadow-lg shadow-teal-400/20"><svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div><div><h4 class="font-bold text-slate-900 mb-1">Monitoreo predictivo con IA</h4><p class="text-sm text-slate-500">Sensores IoT que predicen fallas antes de que ocurran, evitando paradas no programadas y pérdida de producto.</p></div></div>
+            <div class="flex gap-4 items-start"><div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-500 to-teal-500 flex items-center justify-center flex-shrink-0 shadow-lg shadow-sky-400/20"><svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div><h4 class="font-bold text-slate-900 mb-1">Retorno de inversión en 18-24 meses</h4><p class="text-sm text-slate-500">El ahorro energético generado paga la inversión inicial en menos de 2 años, con vida útil de 20+ años.</p></div></div>
+          </div>
+        </div>
+        <div class="reveal reveal-d2 relative">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80" alt="Cámara frigorífica eco-eficiente" class="rounded-3xl shadow-2xl shadow-sky-500/10 w-full h-[500px] object-cover" />
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-5 shadow-xl shadow-slate-200/50 border border-slate-100">
+            <div class="flex items-center gap-3">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-teal-500 flex items-center justify-center"><svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg></div>
+              <div><p class="text-2xl font-black text-slate-900">40%</p><p class="text-xs text-slate-500 font-medium">Ahorro energético promedio</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ GALERÍA DE PROYECTOS ═══════════════════════ -->
+  <section id="proyectos" class="py-24 lg:py-32 bg-white relative overflow-hidden">
+    <div class="blob w-96 h-96 bg-teal-200 top-20 -right-20"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-16 reveal">
+        <span class="inline-block text-sky-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-sky-50 px-4 py-1.5 rounded-full">Portafolio</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mb-5">Proyectos <span class="text-fresh">Destacados</span></h2>
+        <p class="text-slate-500 max-w-2xl mx-auto text-lg">Una selección de proyectos ejecutados que demuestran nuestra capacidad técnica y compromiso con la excelencia.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 stagger">
+        <div class="project-card rounded-2xl overflow-hidden shadow-soft border border-slate-100">
+          <div class="relative h-72"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80" alt="Planta pesquera" class="w-full h-full object-cover" /><div class="project-overlay absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent flex flex-col justify-end p-6"><span class="text-xs text-teal-300 font-bold uppercase tracking-wider mb-1">Pesquería</span><h4 class="text-white font-bold text-lg">Cámara de Congelación -25°C</h4><p class="text-slate-300 text-sm mt-1">Planta procesadora — Callao, Lima</p></div></div>
+        </div>
+        <div class="project-card rounded-2xl overflow-hidden shadow-soft border border-slate-100">
+          <div class="relative h-72"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=600&q=80" alt="Supermercado" class="w-full h-full object-cover" /><div class="project-overlay absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent flex flex-col justify-end p-6"><span class="text-xs text-teal-300 font-bold uppercase tracking-wider mb-1">Retail</span><h4 class="text-white font-bold text-lg">Cadena de Frío Comercial</h4><p class="text-slate-300 text-sm mt-1">Supermercados Andinos — 12 sucursales</p></div></div>
+        </div>
+        <div class="project-card rounded-2xl overflow-hidden shadow-soft border border-slate-100">
+          <div class="relative h-72"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80" alt="Laboratorio" class="w-full h-full object-cover" /><div class="project-overlay absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent flex flex-col justify-end p-6"><span class="text-xs text-teal-300 font-bold uppercase tracking-wider mb-1">Farmacéutico</span><h4 class="text-white font-bold text-lg">Cámara de Vacunas 2-8°C</h4><p class="text-slate-300 text-sm mt-1">Clínica San Pablo — San Isidro</p></div></div>
+        </div>
+        <div class="project-card rounded-2xl overflow-hidden shadow-soft border border-slate-100">
+          <div class="relative h-72"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Restaurante" class="w-full h-full object-cover" /><div class="project-overlay absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent flex flex-col justify-end p-6"><span class="text-xs text-teal-300 font-bold uppercase tracking-wider mb-1">Gastronomía</span><h4 class="text-white font-bold text-lg">Cuarto Frío Restaurante 5★</h4><p class="text-slate-300 text-sm mt-1">Hotel Miraflores — Miraflores</p></div></div>
+        </div>
+        <div class="project-card rounded-2xl overflow-hidden shadow-soft border border-slate-100">
+          <div class="relative h-72"><img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80" alt="Avícola" class="w-full h-full object-cover" /><div class="project-overlay absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent flex flex-col justify-end p-6"><span class="text-xs text-teal-300 font-bold uppercase tracking-wider mb-1">Avicultura</span><h4 class="text-white font-bold text-lg">Túnel de Congelación IQF</h4><p class="text-slate-300 text-sm mt-1">Avícola Pacífico — Arequipa</p></div></div>
+        </div>
+        <div class="project-card rounded-2xl overflow-hidden shadow-soft border border-slate-100">
+          <div class="relative h-72"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=600&q=80" alt="Lácteos" class="w-full h-full object-cover" /><div class="project-overlay absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent flex flex-col justify-end p-6"><span class="text-xs text-teal-300 font-bold uppercase tracking-wider mb-1">Lácteos</span><h4 class="text-white font-bold text-lg">Cadena de Frío de Producción</h4><p class="text-slate-300 text-sm mt-1">Lácteos del Valle — Cajamarca</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CASO DE ESTUDIO ═══════════════════════ -->
+  <section class="py-24 lg:py-32 bg-slate-50 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal bg-white rounded-3xl overflow-hidden shadow-xl shadow-sky-500/5 border border-slate-100">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+          <div class="relative"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80" alt="Caso de estudio" class="w-full h-full min-h-[400px] object-cover" /><div class="absolute top-6 left-6 px-4 py-2 rounded-full bg-white/90 backdrop-blur-sm text-sky-600 text-xs font-bold shadow-sm">CASO DE ÉXITO</div></div>
+          <div class="p-8 lg:p-12 flex flex-col justify-center">
+            <span class="text-xs font-bold text-teal-600 uppercase tracking-[0.25em] mb-3">Pesquera del Sur SAC</span>
+            <h3 class="text-2xl lg:text-3xl font-black text-slate-900 mb-4">De S/ 18,000 a S/ 10,800 mensuales en consumo eléctrico</h3>
+            <p class="text-slate-500 leading-relaxed mb-6">Pesquera del Sur operaba con cámaras frigoríficas antiguas que consumían S/ 18,000 mensuales. Diseñamos un sistema nuevo con compresores inverter, paneles de 150mm y refrigerante R-448A, logrando un ahorro del 40% con mejor rendimiento térmico.</p>
+            <div class="grid grid-cols-3 gap-4 mb-8">
+              <div class="text-center bg-sky-50 rounded-2xl p-4"><div class="text-2xl font-black text-fresh">40%</div><div class="text-xs text-slate-500 mt-1">Ahorro energético</div></div>
+              <div class="text-center bg-teal-50 rounded-2xl p-4"><div class="text-2xl font-black text-fresh">18m</div><div class="text-xs text-slate-500 mt-1">ROI</div></div>
+              <div class="text-center bg-sky-50 rounded-2xl p-4"><div class="text-2xl font-black text-fresh">0</div><div class="text-xs text-slate-500 mt-1">Paradas no planificadas</div></div>
+            </div>
+            <a href="#contacto" class="inline-flex items-center gap-2 text-sky-600 font-bold hover:text-sky-700 transition-colors group">
+              Solicitar un caso similar para su empresa
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PROCESO ═══════════════════════ -->
+  <section id="proceso" class="py-24 lg:py-32 bg-white relative overflow-hidden">
+    <div class="blob w-80 h-80 bg-teal-200 top-10 right-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-20 reveal"><span class="inline-block text-sky-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-sky-50 px-4 py-1.5 rounded-full">Metodología probada</span><h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mb-5">De la Idea a la Operación<br/><span class="text-fresh">en 4 Pasos</span></h2><p class="text-slate-500 max-w-2xl mx-auto text-lg">Un proceso probado que garantiza plazos, presupuesto y resultados medibles.</p></div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 lg:gap-8 relative">
+        <div class="hidden md:block absolute top-[52px] left-[15%] right-[15%] h-0.5 bg-gradient-to-r from-transparent via-sky-200 to-transparent"></div>
+        <div class="reveal reveal-d1 text-center bg-sky-50 rounded-2xl p-8 border border-sky-100 relative z-10"><div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-sky-400 to-sky-500 flex items-center justify-center mb-5 shadow-lg shadow-sky-400/25"><span class="text-xl font-black text-white">01</span></div><h3 class="text-lg font-bold text-slate-900 mb-2">Consultoría</h3><p class="text-slate-500 text-sm leading-relaxed">Visita técnica gratuita, levantamiento de requerimientos y estudio de carga térmica sin costo.</p></div>
+        <div class="reveal reveal-d2 text-center bg-sky-50 rounded-2xl p-8 border border-sky-100 relative z-10"><div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-sky-400 to-teal-500 flex items-center justify-center mb-5 shadow-lg shadow-sky-400/25"><span class="text-xl font-black text-white">02</span></div><h3 class="text-lg font-bold text-slate-900 mb-2">Ingeniería</h3><p class="text-slate-500 text-sm leading-relaxed">Diseño de detalle con planos, especificaciones técnicas y simulación energética del proyecto.</p></div>
+        <div class="reveal reveal-d3 text-center bg-teal-50 rounded-2xl p-8 border border-teal-100 relative z-10"><div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-teal-400 to-teal-500 flex items-center justify-center mb-5 shadow-lg shadow-teal-400/25"><span class="text-xl font-black text-white">03</span></div><h3 class="text-lg font-bold text-slate-900 mb-2">Instalación</h3><p class="text-slate-500 text-sm leading-relaxed">Ejecución con personal certificado, supervisión continua y control de calidad exhaustivo.</p></div>
+        <div class="reveal reveal-d4 text-center bg-teal-50 rounded-2xl p-8 border border-teal-100 relative z-10"><div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-teal-500 to-teal-600 flex items-center justify-center mb-5 shadow-lg shadow-teal-400/25"><span class="text-xl font-black text-white">04</span></div><h3 class="text-lg font-bold text-slate-900 mb-2">Soporte</h3><p class="text-slate-500 text-sm leading-relaxed">Garantía extendida, mantenimiento preventivo programado y monitoreo remoto continuo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ STATS ═══════════════════════ -->
+  <section class="py-24 lg:py-32 bg-gradient-to-br from-sky-500 via-sky-600 to-teal-600 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10"><div class="absolute top-10 left-10 w-40 h-40 rounded-full border-2 border-white"></div><div class="absolute bottom-20 right-20 w-60 h-60 rounded-full border-2 border-white"></div></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-16 reveal"><h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-5">Números que Hablan<br/>por Nuestra Ingeniería</h2><p class="text-sky-100 max-w-2xl mx-auto text-lg">Más de una década construyendo la infraestructura de frío que impulsa la economía peruana.</p></div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+        <div class="reveal text-center bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20"><div class="text-3xl lg:text-4xl font-black text-white mb-1">500+</div><p class="text-xs text-sky-100 font-medium">Proyectos</p></div>
+        <div class="reveal reveal-d1 text-center bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20"><div class="text-3xl lg:text-4xl font-black text-white mb-1">200+</div><p class="text-xs text-sky-100 font-medium">Clientes activos</p></div>
+        <div class="reveal reveal-d2 text-center bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20"><div class="text-3xl lg:text-4xl font-black text-white mb-1">15+</div><p class="text-xs text-sky-100 font-medium">Años</p></div>
+        <div class="reveal reveal-d3 text-center bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20"><div class="text-3xl lg:text-4xl font-black text-white mb-1">98%</div><p class="text-xs text-sky-100 font-medium">Satisfacción</p></div>
+        <div class="reveal reveal-d4 text-center bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20"><div class="text-3xl lg:text-4xl font-black text-white mb-1">4h</div><p class="text-xs text-sky-100 font-medium">Respuesta</p></div>
+        <div class="reveal text-center bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20"><div class="text-3xl lg:text-4xl font-black text-white mb-1">40%</div><p class="text-xs text-sky-100 font-medium">Ahorro energético</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ TESTIMONIOS ═══════════════════════ -->
+  <section id="testimonios" class="py-24 lg:py-32 bg-white relative overflow-hidden">
+    <div class="blob w-72 h-72 bg-teal-200 bottom-10 right-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-16 reveal"><span class="inline-block text-teal-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-teal-50 px-4 py-1.5 rounded-full">Testimonios</span><h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mb-5">Nuestros Clientes<br/><span class="text-fresh">Son Nuestra Mejor Carta</span></h2></div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="reveal reveal-d1 card-lift bg-white rounded-3xl p-8 shadow-soft border border-slate-100"><div class="flex gap-1 mb-5"><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div><p class="text-slate-600 leading-relaxed mb-8 text-[15px]">"Instalaron nuestra cámara de congelación en tiempo récord. El ahorro energético superó expectativas y la inversión se recuperó en menos de 18 meses. Soporte excepcional."</p><div class="flex items-center gap-3 pt-5 border-t border-slate-100"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-sky-400 to-teal-500 flex items-center justify-center text-white font-bold text-sm">CM</div><div><p class="font-bold text-slate-900 text-sm">Ing. Carlos Mendoza</p><p class="text-xs text-slate-400">Gte. Operaciones, Pesquera del Sur</p></div></div></div>
+        <div class="reveal reveal-d2 card-lift bg-white rounded-3xl p-8 shadow-soft border border-slate-100"><div class="flex gap-1 mb-5"><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div><p class="text-slate-600 leading-relaxed mb-8 text-[15px]">"8 años trabajando con EcoFrío y nunca una interrupción en la cadena de frío. Su mantenimiento preventivo es impecable y la respuesta ante emergencias, inmediata."</p><div class="flex items-center gap-3 pt-5 border-t border-slate-100"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-sky-400 to-teal-500 flex items-center justify-center text-white font-bold text-sm">MT</div><div><p class="font-bold text-slate-900 text-sm">María Elena Torres</p><p class="text-xs text-slate-400">Jefa Logística, Supermercados Andinos</p></div></div></div>
+        <div class="reveal reveal-d3 card-lift bg-white rounded-3xl p-8 shadow-soft border border-slate-100"><div class="flex gap-1 mb-5"><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div><p class="text-slate-600 leading-relaxed mb-8 text-[15px]">"La inversión se recuperó en menos de 2 años. El proyecto llave en mano fue ejecutado con total profesionalismo. Altamente recomendados para cualquier escala."</p><div class="flex items-center gap-3 pt-5 border-t border-slate-100"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-sky-400 to-teal-500 flex items-center justify-center text-white font-bold text-sm">RS</div><div><p class="font-bold text-slate-900 text-sm">Roberto Sánchez</p><p class="text-xs text-slate-400">Director, Frutos del Valle EIRL</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CERTIFICACIONES ═══════════════════════ -->
+  <section class="py-20 bg-slate-50 border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 reveal"><span class="inline-block text-slate-500 text-xs font-bold uppercase tracking-[0.25em] mb-3">Certificaciones y Partners Tecnológicos</span></div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 reveal">
+        <div class="bg-white rounded-2xl p-6 text-center shadow-soft border border-slate-100"><div class="w-12 h-12 mx-auto rounded-xl bg-sky-50 flex items-center justify-center mb-3"><svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div><p class="text-xs font-bold text-slate-700">ISO 9001:2015</p></div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-soft border border-slate-100"><div class="w-12 h-12 mx-auto rounded-xl bg-teal-50 flex items-center justify-center mb-3"><svg class="w-6 h-6 text-teal-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><p class="text-xs font-bold text-slate-700">ISO 14001</p></div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-soft border border-slate-100"><div class="w-12 h-12 mx-auto rounded-xl bg-sky-50 flex items-center justify-center mb-3"><svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><p class="text-xs font-bold text-slate-700">ASHRAE Member</p></div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-soft border border-slate-100"><div class="w-12 h-12 mx-auto rounded-xl bg-teal-50 flex items-center justify-center mb-3"><svg class="w-6 h-6 text-teal-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div><p class="text-xs font-bold text-slate-700">Bitzer Partner</p></div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-soft border border-slate-100"><div class="w-12 h-12 mx-auto rounded-xl bg-sky-50 flex items-center justify-center mb-3"><svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg></div><p class="text-xs font-bold text-slate-700">Danfoss Certified</p></div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-soft border border-slate-100"><div class="w-12 h-12 mx-auto rounded-xl bg-teal-50 flex items-center justify-center mb-3"><svg class="w-6 h-6 text-teal-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg></div><p class="text-xs font-bold text-slate-700">HACCP Compliant</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FAQ ═══════════════════════ -->
+  <section id="faq" class="py-24 lg:py-32 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal"><span class="inline-block text-sky-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-sky-50 px-4 py-1.5 rounded-full">Preguntas Frecuentes</span><h2 class="text-3xl sm:text-4xl font-black text-slate-900 mb-5">Resolvemos sus <span class="text-fresh">Dudas</span></h2></div>
+      <div class="space-y-4 reveal">
+        <details class="bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden group">
+          <summary class="flex items-center justify-between p-6 font-bold text-slate-900 hover:text-sky-600 transition-colors"><span>¿Cuánto tiempo toma la instalación de una cámara frigorífica?</span><svg class="w-5 h-5 text-slate-400 faq-chevron flex-shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+          <div class="px-6 pb-6 text-slate-500 leading-relaxed">Dependiendo del tamaño y complejidad, una cámara estándar se instala entre 15 y 30 días hábiles. Proyectos llave en mano con ingeniería de detalle pueden tomar entre 45 y 90 días. Durante la consultoría inicial le proporcionamos un cronograma detallado con hitos de entrega.</div>
+        </details>
+        <details class="bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden group">
+          <summary class="flex items-center justify-between p-6 font-bold text-slate-900 hover:text-sky-600 transition-colors"><span>¿Qué garantía ofrecen en sus instalaciones?</span><svg class="w-5 h-5 text-slate-400 faq-chevron flex-shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+          <div class="px-6 pb-6 text-slate-500 leading-relaxed">Ofrecemos 2 años de garantía integral en la instalación completa y hasta 5 años en equipos principales (compresores, condensadores). Los paneles isotérmicos tienen garantía de 10 años. Adicionalmente, nuestros contratos de mantenimiento preventivo extienden la vida útil de los equipos a más de 20 años.</div>
+        </details>
+        <details class="bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden group">
+          <summary class="flex items-center justify-between p-6 font-bold text-slate-900 hover:text-sky-600 transition-colors"><span>¿Qué tipo de refrigerantes utilizan?</span><svg class="w-5 h-5 text-slate-400 faq-chevron flex-shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+          <div class="px-6 pb-6 text-slate-500 leading-relaxed">Utilizamos refrigerantes ecológicos de bajo GWP (Potencial de Calentamiento Global) como R-448A, R-449A y CO₂ (R-744) para aplicaciones de baja temperatura. Todos cumplen con el Protocolo de Montreal y la Enmienda de Kigali, garantizando el menor impacto ambiental posible.</div>
+        </details>
+        <details class="bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden group">
+          <summary class="flex items-center justify-between p-6 font-bold text-slate-900 hover:text-sky-600 transition-colors"><span>¿Realizan el estudio de carga térmica sin costo?</span><svg class="w-5 h-5 text-slate-400 faq-chevron flex-shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+          <div class="px-6 pb-6 text-slate-500 leading-relaxed">Sí, el estudio de carga térmica y la visita técnica de evaluación son completamente gratuitos y sin compromiso. Nuestro ingeniero especialista visita su instalación, toma mediciones y elabora un informe técnico con la capacidad frigorífica requerida, las opciones de equipamiento y una estimación de inversión.</div>
+        </details>
+        <details class="bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden group">
+          <summary class="flex items-center justify-between p-6 font-bold text-slate-900 hover:text-sky-600 transition-colors"><span>¿Atienden emergencias fuera del horario comercial?</span><svg class="w-5 h-5 text-slate-400 faq-chevron flex-shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+          <div class="px-6 pb-6 text-slate-500 leading-relaxed">Absolutamente. Contamos con un equipo de emergencias disponible 24/7, los 365 días del año, para clientes con contrato de mantenimiento. En Lima Metropolitana, nuestro tiempo de respuesta garantizado es de menos de 4 horas. Para provincias, coordinamos con nuestro equipo local más cercano.</div>
+        </details>
+        <details class="bg-slate-50 rounded-2xl border border-slate-100 overflow-hidden group">
+          <summary class="flex items-center justify-between p-6 font-bold text-slate-900 hover:text-sky-600 transition-colors"><span>¿Cuál es el retorno de inversión típico?</span><svg class="w-5 h-5 text-slate-400 faq-chevron flex-shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+          <div class="px-6 pb-6 text-slate-500 leading-relaxed">El ROI promedio de nuestras cámaras eco-eficientes es de 18 a 24 meses, gracias al ahorro energético del 30-40% frente a sistemas convencionales. Esto significa que la cámara prácticamente se paga sola con el ahorro generado, y después de ese período todo el ahorro es ganancia neta durante los 20+ años de vida útil.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CTA ═══════════════════════ -->
+  <section class="relative py-24 overflow-hidden bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative reveal">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-50 border border-teal-200 mb-8"><svg class="w-4 h-4 text-teal-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg><span class="text-teal-700 text-sm font-semibold">Cotización en menos de 24 horas</span></div>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mb-6">¿Listo para Reducir su<br/><span class="text-fresh">Consumo Energético</span>?</h2>
+      <p class="text-xl text-slate-500 mb-10 max-w-2xl mx-auto leading-relaxed">Solicite una evaluación gratuita y descubra cuánto puede ahorrar con una cámara frigorífica eco-eficiente diseñada para su operación.</p>
+      <a href="#contacto" class="group inline-flex items-center gap-3 px-10 py-5 bg-gradient-to-r from-sky-500 to-teal-500 text-white font-bold text-lg rounded-full shadow-xl shadow-sky-500/25 hover:shadow-2xl hover:shadow-sky-500/30 transition-all duration-300 hover:-translate-y-1">Solicitar Evaluación Gratuita <svg class="w-6 h-6 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ COBERTURA ═══════════════════════ -->
+  <section id="cobertura" class="py-24 lg:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <span class="inline-block text-sky-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-sky-50 px-4 py-1.5 rounded-full">Cobertura nacional</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mb-5">Donde su Empresa<br/><span class="text-fresh">Nos Necesite</span></h2>
+          <p class="text-slate-500 text-lg leading-relaxed mb-8">Base operativa en Lima con equipos técnicos en las principales ciudades. Cobertura nacional con tiempos de respuesta competitivos.</p>
+          <div class="grid grid-cols-3 sm:grid-cols-4 gap-2.5"><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">Miraflores</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">San Isidro</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">Surco</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">La Molina</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">San Borja</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">Callao</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">Ate</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">Los Olivos</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">Chorrillos</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">SJL</span><span class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg text-center font-medium">VMT</span><span class="text-xs text-sky-600 bg-sky-50 px-3 py-2 rounded-lg text-center font-semibold border border-sky-200">+ todos</span></div>
+          <p class="mt-5 text-sm text-slate-400">También en Arequipa, Trujillo, Chiclayo, Piura, Cusco, Huancayo, Ica e Iquitos.</p>
+        </div>
+        <div class="reveal reveal-d2"><div class="rounded-3xl overflow-hidden shadow-xl shadow-sky-500/10 border border-slate-100"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80" alt="Instalación frigorífica" class="w-full h-80 lg:h-[420px] object-cover" /></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACTO ═══════════════════════ -->
+  <section id="contacto" class="py-24 lg:py-32 bg-sky-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal"><span class="inline-block text-teal-600 text-xs font-bold uppercase tracking-[0.25em] mb-4 bg-teal-50 px-4 py-1.5 rounded-full">Contacto directo</span><h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mb-5">Solicite su <span class="text-fresh">Cotización Gratuita</span></h2><p class="text-slate-500 max-w-2xl mx-auto text-lg">Un ingeniero especialista le contactará en menos de 24 horas con una propuesta personalizada y sin compromiso.</p></div>
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-10">
+        <div class="lg:col-span-3 reveal">
+          <form class="space-y-5 bg-white p-8 lg:p-10 rounded-3xl shadow-soft border border-slate-100">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5"><div><label class="block text-sm font-semibold text-slate-700 mb-1.5">Nombre completo *</label><input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none" placeholder="Ingrese su nombre" /></div><div><label class="block text-sm font-semibold text-slate-700 mb-1.5">Empresa *</label><input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none" placeholder="Nombre de la empresa" /></div></div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5"><div><label class="block text-sm font-semibold text-slate-700 mb-1.5">Teléfono *</label><input type="tel" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none" placeholder="+51 999 999 999" /></div><div><label class="block text-sm font-semibold text-slate-700 mb-1.5">Email *</label><input type="email" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none" placeholder="correo@empresa.com" /></div><div><label class="block text-sm font-semibold text-slate-700 mb-1.5">RUC</label><input type="text" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none" placeholder="20XXXXXXXXX" /></div></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5"><div><label class="block text-sm font-semibold text-slate-700 mb-1.5">Tipo de proyecto *</label><select required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none"><option value="" disabled selected>Seleccione...</option><option>Cámara de Refrigeración</option><option>Cámara de Congelación</option><option>Mantenimiento</option><option>Proyecto Llave en Mano</option><option>Otro</option></select></div><div><label class="block text-sm font-semibold text-slate-700 mb-1.5">M² aproximados</label><input type="text" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none" placeholder="Ej: 50 m²" /></div></div>
+            <div><label class="block text-sm font-semibold text-slate-700 mb-1.5">Cuéntenos sobre su proyecto</label><textarea rows="4" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all outline-none resize-none" placeholder="Dimensiones, temperatura deseada, tipo de producto a almacenar..."></textarea></div>
+            <label class="flex items-start gap-3 cursor-pointer"><input type="checkbox" class="mt-1 accent-teal-500 w-4 h-4" /><span class="text-xs text-slate-400 leading-relaxed">Acepto la política de privacidad y autorizo el contacto comercial.</span></label>
+            <button type="submit" class="w-full py-4 bg-gradient-to-r from-sky-500 to-teal-500 text-white font-bold text-lg rounded-xl shadow-lg shadow-sky-500/25 hover:shadow-xl hover:shadow-sky-500/30 transition-all duration-300 hover:-translate-y-0.5">Enviar Solicitud</button>
+          </form>
+        </div>
+        <div class="lg:col-span-2 reveal reveal-d2">
+          <div class="bg-white rounded-3xl p-8 shadow-soft border border-slate-100 space-y-7">
+            <h3 class="text-lg font-bold text-slate-900">Información de contacto</h3>
+            <div class="space-y-5">
+              <a href="tel:+5115550123" class="flex items-center gap-4 group"><div class="w-11 h-11 rounded-xl bg-sky-50 flex items-center justify-center group-hover:bg-sky-100 transition-colors"><svg class="w-5 h-5 text-sky-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div><div><p class="font-semibold text-slate-900 text-sm">Teléfono</p><p class="text-slate-500 text-sm">(01) 555-0123</p></div></a>
+              <a href="https://wa.me/51999888777" class="flex items-center gap-4 group"><div class="w-11 h-11 rounded-xl bg-green-50 flex items-center justify-center group-hover:bg-green-100 transition-colors"><svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg></div><div><p class="font-semibold text-slate-900 text-sm">WhatsApp</p><p class="text-slate-500 text-sm">+51 999 888 777</p></div></a>
+              <a href="mailto:ventas@ecofrioperu.com" class="flex items-center gap-4 group"><div class="w-11 h-11 rounded-xl bg-teal-50 flex items-center justify-center group-hover:bg-teal-100 transition-colors"><svg class="w-5 h-5 text-teal-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div><div><p class="font-semibold text-slate-900 text-sm">Email</p><p class="text-slate-500 text-sm">ventas@ecofrioperu.com</p></div></a>
+              <div class="flex items-center gap-4"><div class="w-11 h-11 rounded-xl bg-slate-50 flex items-center justify-center"><svg class="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div><div><p class="font-semibold text-slate-900 text-sm">Dirección</p><p class="text-slate-500 text-sm">Av. Industrial 1234, Lima</p></div></div>
+              <div class="flex items-center gap-4"><div class="w-11 h-11 rounded-xl bg-amber-50 flex items-center justify-center"><svg class="w-5 h-5 text-amber-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><div><p class="font-semibold text-slate-900 text-sm">Horario</p><p class="text-slate-500 text-sm">Lun-Sáb 8am-6pm | Emergencias 24/7</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="bg-slate-900 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+        <div><div class="flex items-center gap-2 mb-4"><div class="w-8 h-8 rounded-lg bg-gradient-to-br from-sky-500 to-teal-500 flex items-center justify-center"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m-8-9H3m18 0h-1"/></svg></div><span class="font-bold text-white">EcoFrío</span></div><p class="text-sm text-slate-400 leading-relaxed">Refrigeración industrial sostenible para empresas que exigen eficiencia y responsabilidad ambiental.</p></div>
+        <div><h4 class="font-semibold text-white mb-4 text-xs uppercase tracking-wider">Servicios</h4><ul class="space-y-2 text-sm text-slate-400"><li><a href="#servicios" class="hover:text-teal-400 transition-colors">Refrigeración</a></li><li><a href="#servicios" class="hover:text-teal-400 transition-colors">Congelación</a></li><li><a href="#servicios" class="hover:text-teal-400 transition-colors">Mantenimiento 24/7</a></li><li><a href="#servicios" class="hover:text-teal-400 transition-colors">Llave en Mano</a></li></ul></div>
+        <div><h4 class="font-semibold text-white mb-4 text-xs uppercase tracking-wider">Empresa</h4><ul class="space-y-2 text-sm text-slate-400"><li><a href="#eco" class="hover:text-teal-400 transition-colors">Eco-eficiencia</a></li><li><a href="#proyectos" class="hover:text-teal-400 transition-colors">Proyectos</a></li><li><a href="#testimonios" class="hover:text-teal-400 transition-colors">Testimonios</a></li><li><a href="#faq" class="hover:text-teal-400 transition-colors">FAQ</a></li></ul></div>
+        <div><h4 class="font-semibold text-white mb-4 text-xs uppercase tracking-wider">Legal</h4><ul class="space-y-2 text-sm text-slate-400"><li><a href="#" class="hover:text-teal-400 transition-colors">Términos</a></li><li><a href="#" class="hover:text-teal-400 transition-colors">Privacidad</a></li><li><a href="#" class="hover:text-teal-400 transition-colors">Libro de Reclamaciones</a></li></ul></div>
+      </div>
+      <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="text-xs text-slate-500">&copy; 2025 EcoFrío Perú. Todos los derechos reservados.</p><p class="text-xs text-slate-500">RUC: 20XXXXXXXXX | Lima, Perú</p></div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Scroll reveal
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal, .stagger').forEach(el => observer.observe(el));
+
+      // Menú hamburguesa
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIcon = document.getElementById('menuIcon');
+      const closeIcon = document.getElementById('closeIcon');
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isOpen = !mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          menuIcon.classList.toggle('hidden');
+          closeIcon.classList.toggle('hidden');
+          document.body.style.overflow = isOpen ? '' : 'hidden';
+        });
+
+        // Cerrar menú al hacer click en un link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+            document.body.style.overflow = '';
+          });
+        });
+      }
+
+      // Header con sombra al hacer scroll
+      const header = document.querySelector('header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          header.classList.add('shadow-lg', 'shadow-slate-200/50');
+        } else {
+          header.classList.remove('shadow-lg', 'shadow-slate-200/50');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
