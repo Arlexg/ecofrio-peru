@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sky-50: #F0F9FF;
+  --color-sky-100: #E0F2FE;
+  --color-sky-200: #BAE6FD;
+  --color-sky-400: #38BDF8;
+  --color-sky-500: #0EA5E9;
+  --color-sky-600: #0284C7;
+  --color-teal-50: #F0FDFA;
+  --color-teal-100: #CCFBF1;
+  --color-teal-400: #2DD4BF;
+  --color-teal-500: #14B8A6;
+  --color-teal-600: #0D9488;
+  --color-teal-700: #0F766E;
+  --color-slate-50: #F8FAFC;
+  --color-slate-100: #F1F5F9;
+  --color-slate-200: #E2E8F0;
+  --color-slate-300: #CBD5E1;
+  --color-slate-400: #94A3B8;
+  --color-slate-500: #64748B;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1E293B;
+  --color-slate-900: #0F172A;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+/* ── Marquee infinito ──────────────────────────────────────────────── */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+.marquee-track:hover { animation-play-state: paused; }
+
+/* ── Hero slideshow ────────────────────────────────────────────────── */
+@keyframes heroSlideshow {
+  0%   { opacity: 0; transform: scale(1.08); }
+  5%   { opacity: 1; transform: scale(1); }
+  30%  { opacity: 1; transform: scale(1); }
+  35%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  animation: heroSlideshow 18s infinite;
+}
+.hero-slide:nth-child(1) { animation-delay: 0s; }
+.hero-slide:nth-child(2) { animation-delay: 6s; }
+.hero-slide:nth-child(3) { animation-delay: 12s; }
+
+/* ── Reveal on scroll ──────────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-d1 { transition-delay: 0.1s; }
+.reveal-d2 { transition-delay: 0.2s; }
+.reveal-d3 { transition-delay: 0.3s; }
+.reveal-d4 { transition-delay: 0.4s; }
+
+/* ── Card hover ────────────────────────────────────────────────────── */
+.card-lift {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-lift:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 60px -15px rgba(14, 165, 233, 0.15);
+}
+
+/* ── Gradient text ─────────────────────────────────────────────────── */
+.text-fresh {
+  background: linear-gradient(135deg, #0EA5E9, #14B8A6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Soft shadow card ──────────────────────────────────────────────── */
+.shadow-soft {
+  box-shadow: 0 4px 30px rgba(14, 165, 233, 0.06),
+              0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* ── Glass morphism ────────────────────────────────────────────────── */
+.glass-light {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* ── Blob background ───────────────────────────────────────────────── */
+.blob {
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.15;
+  position: absolute;
+  pointer-events: none;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F8FAFC; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #0EA5E9; }
+
+/* ── FAQ Accordion ─────────────────────────────────────────────────── */
+details summary { cursor: pointer; list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details[open] summary .faq-chevron { transform: rotate(180deg); }
+.faq-chevron { transition: transform 0.3s ease; }
+
+/* ── Project gallery hover ─────────────────────────────────────────── */
+.project-card { position: relative; overflow: hidden; }
+.project-card .project-overlay {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.project-card:hover .project-overlay { opacity: 1; }
+.project-card img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.project-card:hover img { transform: scale(1.08); }
+
+/* ── Stagger reveal ────────────────────────────────────────────────── */
+.stagger > * { opacity: 0; transform: translateY(20px); }
+.stagger.visible > *:nth-child(1) { animation: staggerIn 0.5s 0.0s forwards; }
+.stagger.visible > *:nth-child(2) { animation: staggerIn 0.5s 0.08s forwards; }
+.stagger.visible > *:nth-child(3) { animation: staggerIn 0.5s 0.16s forwards; }
+.stagger.visible > *:nth-child(4) { animation: staggerIn 0.5s 0.24s forwards; }
+.stagger.visible > *:nth-child(5) { animation: staggerIn 0.5s 0.32s forwards; }
+.stagger.visible > *:nth-child(6) { animation: staggerIn 0.5s 0.40s forwards; }
+
+@keyframes staggerIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Mobile responsive fixes ───────────────────────────────────────── */
+@media (max-width: 640px) {
+  /* Hero: mejor spacing en móvil */
+  #hero h1 { font-size: 2rem !important; line-height: 1.15 !important; }
+  #hero .reveal-d4 { gap: 1.5rem !important; }
+
+  /* Hero badge: texto más pequeño */
+  #hero .inline-flex.items-center span { font-size: 0.7rem !important; }
+
+  /* Servicios: imágenes más bajas en móvil */
+  #servicios .h-64 { height: 12rem !important; }
+
+  /* Galería: cards más compactas */
+  #proyectos .h-72 { height: 14rem !important; }
+
+  /* Stats: texto más pequeño */
+  .text-3xl.lg\:text-4xl { font-size: 1.75rem !important; }
+
+  /* FAQ: padding más compacto */
+  details summary { padding: 1rem !important; font-size: 0.875rem !important; }
+  details > div { padding: 0 1rem 1rem 1rem !important; font-size: 0.8125rem !important; }
+
+  /* Contacto: form padding */
+  form.rounded-3xl { padding: 1.25rem !important; }
+
+  /* Cobertura: imagen más baja */
+  #cobertura img { height: 16rem !important; }
+}
+
+/* ── Touch-friendly: botones más grandes en móvil ──────────────────── */
+@media (hover: none) and (pointer: coarse) {
+  a[href^="tel"], a[href^="https://wa"], a[href^="mailto"] {
+    min-height: 48px;
+  }
+  button, [type="submit"], select, input, textarea {
+    font-size: 16px !important; /* Evita zoom en iOS */
+  }
+}
